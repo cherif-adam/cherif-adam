@@ -64,7 +64,7 @@ I build complete mobile products, from the Flutter app to the backend: database 
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/cherif-adem-a157702a1/) · CV available on request
+[LinkedIn](https://www.linkedin.com/in/adam-cherif-dev/) · CV available on request
 
 ---
 
